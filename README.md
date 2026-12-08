@@ -1,4 +1,4 @@
-## Hi there, I'm Samim Shoaib! 👋  
+## Hi there, I'm Shoaib samim! 👋  
 
 NIT Allahabad
 
