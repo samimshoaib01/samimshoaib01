@@ -4,7 +4,7 @@ NIT Allahabad
 
 - [LinkedIn](https://www.linkedin.com/in/shoaib-samim-805123263/)  
 - [Twitter](https://twitter.com/your-handle)  
-- 📫 Email: samim.shoaib01@gmail.com  
+- 📫 Email: samimshoaib01@gmail.com  
 
 ---
 
